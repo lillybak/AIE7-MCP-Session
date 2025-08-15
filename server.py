@@ -31,9 +31,9 @@ def metal_prices(query: str) -> str:
     """Get the latest metal prices"""
     try:
         # Get API key from environment
-        api_key = os.getenv("METALS_DEV_API_KEY")
+        api_key = os.getenv("METAL_API_KEY")
         if not api_key:
-            return "Error: METALS_DEV_API_KEY not found in environment variables"
+            return "Error: METAL_API_KEY not found in environment variables"
         
         # Make API call to metals.dev
         url = f"https://api.metals.dev/v1/latest?api_key={api_key}&currency=USD&unit=toz"
